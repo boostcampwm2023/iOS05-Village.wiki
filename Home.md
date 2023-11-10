@@ -65,7 +65,8 @@
     <a href="https://chisel-people-43b.notion.site/90695e871f4d4ba9962236ab812159a2?pvs=4">브랜치 전략</a> |
     <a href="https://chisel-people-43b.notion.site/82d16ab79669468cbad2cc3281bd7afe?pvs=4">커밋 컨벤션</a> |
     <a href="https://chisel-people-43b.notion.site/PR-4d20a9803c4e41028297591dbefabd9e?pvs=4">PR, 이슈 템플릿</a> |
-    <a href="https://chisel-people-43b.notion.site/9a3ad21d5e434b65a4510aa302cb3b9d?pvs=4">개발 환경</a>
+    <a href="https://chisel-people-43b.notion.site/9a3ad21d5e434b65a4510aa302cb3b9d?pvs=4">개발 환경</a> |
+    <a href="https://chisel-people-43b.notion.site/1334446584954800a5ccae3ea22a6be6?v=1c03273371854024bae8e2d1e887d9b3&pvs=4">백로그</a>
 </div>
 
 ## 📔 기획 / 디자인

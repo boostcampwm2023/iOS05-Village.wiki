@@ -51,6 +51,17 @@
 
 <h2> 발표 준비 </h2>
 <u1>
-    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84">프로젝트 현황 공유</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13331972/iOS05-Village-Week1.pdf">1주차 발표 자료 다운로드</a></li>
+    <li><a href="https://docs.google.com/presentation/d/11eUOKIKpOumuCGl1x-6NcGAU1rfQHEa2V9NvTXw_qx4/edit?usp=sharing">1주차 발표 자료 링크</a>
+    <li><a href="">2주차 발표 자료 다운로드</a></li>
+    <li><a href="">2주차 발표 자료 링크</a></li>
+    <li><a href="">3주차 발표 자료 다운로드</a></li>
+    <li><a href="">3주차 발표 자료 링크</a></li>
+    <li><a href="">4주차 발표 자료 다운로드</a></li>
+    <li><a href="">4주차 발표 자료 링크</a></li>
+    <li><a href="">5주차 발표 자료 다운로드</a></li>
+    <li><a href="">5주차 발표 자료 링크</a></li>
+    <li><a href="">6주차 발표 자료 다운로드</a></li>
+    <li><a href="">6주차 발표 자료 링크</a></li>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4">아이디어</a></li>
 </ul>

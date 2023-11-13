@@ -1,39 +1,48 @@
 <h2> 팀 문화 </h2>
 <u1>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/멤버-소개">멤버 소개</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/그라운드-룰">그라운드 룰</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/브랜치-전략">브랜치 전략</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/개발-환경">개발 환경</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/커밋-컨벤션">커밋 컨벤션</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/PR-및-이슈-컨벤션">PR 및 이슈 컨벤션</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">코딩 컨벤션</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%9B%90%ED%95%98%EB%8A%94-%EA%B2%BD%ED%97%98">원하는 경험</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/멤버-소개">멤버 소개</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/그라운드-룰">그라운드 룰</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/브랜치-전략">브랜치 전략</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/개발-환경">개발 환경</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/커밋-컨벤션">커밋 컨벤션</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/PR-및-이슈-컨벤션">PR 및 이슈 컨벤션</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">코딩 컨벤션</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%9B%90%ED%95%98%EB%8A%94-%EA%B2%BD%ED%97%98">원하는 경험</a></li>
 </ul>
+    
 <h2> 개발 문서 </h2>
 <ul>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC">기술적 고민</a></li>
-<li><a href="">학습</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a></li>
-<li><a href="https://github.com/orgs/boostcampwm2023/projects/85">백로그</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/API-명세서">API 명세서</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/ERD">ERD</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC">기술적 고민</a></li>
+    <li><a href="">학습</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a></li>
+    <li><a href="https://github.com/orgs/boostcampwm2023/projects/85">백로그</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/API-명세서">API 명세서</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/ERD">ERD</a></li>
 </ul>
+
+<h2> 디자인 </h2>
+<ul>
+    <li><a href="https://www.figma.com/file/CFNBteQf2aoErI1mpzyyWA/iOS05-Village?type=design&node-id=0%3A1&mode=design&t=E0TvNoutdTUPNQeP-1">Figma</a></li>
+</ul>
+
 <h2> 멘토링 및 피드백 </h2>
 <u1>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/Week1-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">Week1 멘토링 일지</a></li>
-<li><a href="">Week2 멘토링 일지</a></li>
-<li><a href="">Week3 멘토링 일지</a></li>
-<li><a href="">Week4 멘토링 일지</a></li>
-<li><a href="">Week5 멘토링 일지</a></li>
-<li><a href="">Week6 멘토링 일지</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%BA%A0%ED%8D%BC-%ED%94%BC%EB%93%9C%EB%B0%B1">마스터클래스 캠퍼 피드백</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/Week1-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">Week1 멘토링 일지</a></li>
+    <li><a href="">Week2 멘토링 일지</a></li>
+    <li><a href="">Week3 멘토링 일지</a></li>
+    <li><a href="">Week4 멘토링 일지</a></li>
+    <li><a href="">Week5 멘토링 일지</a></li>
+    <li><a href="">Week6 멘토링 일지</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%BA%A0%ED%8D%BC-%ED%94%BC%EB%93%9C%EB%B0%B1">마스터클래스 캠퍼 피드백</a></li>
 </ul>
+
 <h2> 회의 </h2>
 <ul>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%08%ED%9A%8C%EC%9D%98-%EA%B8%B0%EB%A1%9D"> 기록 </a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%08%ED%9A%8C%EC%9D%98-%EA%B8%B0%EB%A1%9D"> 기록 </a></li>
 </ul>
+
 <h2> 발표 준비 </h2>
 <u1>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84">프로젝트 현황 공유</a></li>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4">아이디어</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84">프로젝트 현황 공유</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4">아이디어</a></li>
 </ul>

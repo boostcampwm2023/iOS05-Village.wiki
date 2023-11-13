@@ -28,13 +28,7 @@
 <li><a href="">Week6 멘토링 일지</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%BA%A0%ED%8D%BC-%ED%94%BC%EB%93%9C%EB%B0%B1">마스터클래스 캠퍼 피드백</a></li>
 </ul>
-<h2> 회의 기록 </h2>
-<u1>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼</a></li>
-<li><a href="">스프린트 계획</a></li>
-<li><a href="">주간 회고록</a></li>
-<li><a href="">개인 회고록</a></li>
-</ul>
+<h2><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%08%ED%9A%8C%EC%9D%98-%EA%B8%B0%EB%A1%9D"> 회의 기록 </a></h2>
 <h2> 발표 준비 </h2>
 <u1>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84">프로젝트 현황 공유</a></li>

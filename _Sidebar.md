@@ -30,7 +30,7 @@
 </ul>
 <h2> 회의 기록 </h2>
 <u1>
-<li><a href="">데일리 스크럼</a></li>
+<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼</a></li>
 <li><a href="">스프린트 계획</a></li>
 <li><a href="">주간 회고록</a></li>
 <li><a href="">개인 회고록</a></li>

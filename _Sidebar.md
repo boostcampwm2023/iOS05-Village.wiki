@@ -29,6 +29,13 @@
 <li><a href="">Week6 멘토링 일지</a></li>
 <li><a href="">마스터클래스 캠퍼 피드백</a></li>
 </ul>
+<h2> 회의 기록 </h2>
+<u1>
+<li><a href="">데일리 스크럼</a></li>
+<li><a href="">스프린트 계획</a></li>
+<li><a href="">주간 회고록</a></li>
+<li><a href="">개인 회고록</a></li>
+</ul>
 <h2> 발표 준비 </h2>
 <u1>
 <li><a href="">프로젝트 현황 공유</a></li>

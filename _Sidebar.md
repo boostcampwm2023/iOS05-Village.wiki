@@ -1,7 +1,7 @@
 <h1><a href="">Home</a></h1>
-<h1> 팀 문화 </h1>
+<h2> 팀 문화 </h2>
 <u1>
-<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/팀-소개">팀 소개</a></li>
+<li><a href="">팀 소개</a></li>
 <li><a href="">그라운드 룰</a></li>
 <li><a href="">브랜치 전략</a></li>
 <li><a href="">개발 환경</a></li>
@@ -9,4 +9,28 @@
 <li><a href="">PR 및 이슈 컨벤션</a></li>
 <li><a href="">코딩 컨벤션</a></li>
 <li><a href="">원하는 경험</a></li>
+</ul>
+<h2> 개발 문서 </h2>
+<u1>
+<li><a href="">기술적 고민</a></li>
+<li><a href="">학습</a></li>
+<li><a href="">기획서</a></li>
+<li><a href="">백로그</a></li>
+<li><a href="">API 명세서</a></li>
+<li><a href="">ERD</a></li>
+</ul>
+<h2> 멘토링 및 피드백 </h2>
+<u1>
+<li><a href="">Week1 멘토링 일지</a></li>
+<li><a href="">Week2 멘토링 일지</a></li>
+<li><a href="">Week3 멘토링 일지</a></li>
+<li><a href="">Week4 멘토링 일지</a></li>
+<li><a href="">Week5 멘토링 일지</a></li>
+<li><a href="">Week6 멘토링 일지</a></li>
+<li><a href="">마스터클래스 캠퍼 피드백</a></li>
+</ul>
+<h2> 발표 준비 </h2>
+<u1>
+<li><a href="">프로젝트 현황 공유</a></li>
+<li><a href="">아이디어</a></li>
 </ul>

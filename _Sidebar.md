@@ -13,7 +13,7 @@
 <h2> 개발 문서 </h2>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC">기술적 고민</a></li>
-    <li><a href="">학습</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%ED%95%99%EC%8A%B5">학습</a></li>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a></li>
     <li><a href="https://github.com/orgs/boostcampwm2023/projects/85">백로그</a></li>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/API-명세서">API 명세서</a></li>

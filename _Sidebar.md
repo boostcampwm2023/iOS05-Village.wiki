@@ -1,6 +1,6 @@
 <h2> 팀 문화 </h2>
 <u1>
-<li><a href="">팀 소개</a></li>
+<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/팀-소개">멤버 소개</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/그라운드-룰">그라운드 룰</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/브랜치-전략">브랜치 전략</a></li>
 <li><a href="">개발 환경</a></li>

@@ -23,6 +23,7 @@
 <h2> 디자인 </h2>
 <ul>
     <li><a href="https://www.figma.com/file/CFNBteQf2aoErI1mpzyyWA/iOS05-Village?type=design&node-id=0%3A1&mode=design&t=E0TvNoutdTUPNQeP-1">Figma</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13334084/iOS05-Village.pdf">PDF 다운로드</a></li>
 </ul>
 
 <h2> 멘토링 및 피드백 </h2>

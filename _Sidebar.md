@@ -14,7 +14,7 @@
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC">기술적 고민</a></li>
 <li><a href="">학습</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a></li>
-<li><a href="">백로그</a></li>
+<li><a href="https://github.com/orgs/boostcampwm2023/projects/85">백로그</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/API-명세서">API 명세서</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/ERD">ERD</a></li>
 </ul>

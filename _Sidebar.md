@@ -33,7 +33,7 @@
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13334084/iOS05-Village.pdf">PDF 다운로드</a></li>
 </ul>
 
-<h2><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B0%8F-%ED%94%BC%EB%93%9C%EB%B0%B1"> 멘토링 및 피드백 </a></h2>
+<h2> 멘토링 및 피드백 </h2>
 <u1>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/Week1-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">Week1 멘토링 일지</a></li>
     <li><a href="">Week2 멘토링 일지</a></li>

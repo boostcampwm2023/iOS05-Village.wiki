@@ -35,5 +35,5 @@
 <h2> 발표 준비 </h2>
 <u1>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84">프로젝트 현황 공유</a></li>
-<li><a href="">아이디어</a></li>
+<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4">아이디어</a></li>
 </ul>

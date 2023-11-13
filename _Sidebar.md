@@ -16,7 +16,7 @@
 <li><a href="">기획서</a></li>
 <li><a href="">백로그</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/API-명세서">API 명세서</a></li>
-<li><a href="">ERD</a></li>
+<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/ERD">ERD</a></li>
 </ul>
 <h2> 멘토링 및 피드백 </h2>
 <u1>

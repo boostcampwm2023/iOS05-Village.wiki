@@ -10,7 +10,7 @@
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%9B%90%ED%95%98%EB%8A%94-%EA%B2%BD%ED%97%98">원하는 경험</a></li>
 </ul>
 <h2> 개발 문서 </h2>
-<u1>
+<ul>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC">기술적 고민</a></li>
 <li><a href="">학습</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a></li>

@@ -10,7 +10,7 @@ Village는 이웃과 함께하는 대여서비스입니다.
 
 Village는 일시적으로 필요한 물건을 구매하는 것이 부담스러운 사람들을 위한 개인간 물품 대여 플랫폼을 제공합니다.
 
-### 주요 기능
+## 🛠️ 주요 기능
 - 필요한 물품이나 빌려주고 싶은 물품을 게시할 수 있습니다.
 - 거래자간에 채팅 서비스를 제공합니다.
 - 필요한 물품을 손쉽게 찾을 수 있는 검색 기능을 제공합니다.
@@ -73,7 +73,7 @@ Village는 일시적으로 필요한 물건을 구매하는 것이 부담스러�
     </tr>
 </table>
 
-## 바로가기
+## ⭐️ 바로가기
 
 |[위키 홈](https://github.com/boostcampwm2023/iOS05-Village/wiki)|[팀 문화](https://github.com/boostcampwm2023/iOS05-Village/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)|[개발 문서](https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)|[디자인](https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%94%94%EC%9E%90%EC%9D%B8)|[멘토링 및 피드백](https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B0%8F-%ED%94%BC%EB%93%9C%EB%B0%B1#-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C-)|[회의 기록](https://github.com/boostcampwm2023/iOS05-Village/wiki/%08%ED%9A%8C%EC%9D%98-%EA%B8%B0%EB%A1%9D)|[발표 자료](https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84)|
 |--|--|--|--|--|--|--|

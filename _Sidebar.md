@@ -52,7 +52,6 @@
 <h2> 발표 준비 </h2>
 <u1>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13331972/iOS05-Village-Week1.pdf">1주차 발표 자료 다운로드</a></li>
-    <li><a href="https://docs.google.com/presentation/d/11eUOKIKpOumuCGl1x-6NcGAU1rfQHEa2V9NvTXw_qx4/edit?usp=sharing">1주차 발표 자료 링크</a>
     <li><a href="">2주차 발표 자료 다운로드</a></li>
     <li><a href="">3주차 발표 자료 다운로드</a></li>
     <li><a href="">4주차 발표 자료 다운로드</a></li>

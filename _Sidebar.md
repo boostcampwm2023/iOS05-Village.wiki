@@ -7,7 +7,7 @@
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/커밋-컨벤션">커밋 컨벤션</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/PR-및-이슈-컨벤션">PR 및 이슈 컨벤션</a></li>
 <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">코딩 컨벤션</a></li>
-<li><a href="">원하는 경험</a></li>
+<li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%9B%90%ED%95%98%EB%8A%94-%EA%B2%BD%ED%97%98">원하는 경험</a></li>
 </ul>
 <h2> 개발 문서 </h2>
 <u1>

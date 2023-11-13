@@ -1,4 +1,3 @@
-<h1><a href="">Home</a></h1>
 <h2> 팀 문화 </h2>
 <u1>
 <li><a href="">팀 소개</a></li>

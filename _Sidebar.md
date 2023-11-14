@@ -47,6 +47,7 @@
 <h2> 회의 </h2>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%08%ED%9A%8C%EC%9D%98-%EA%B8%B0%EB%A1%9D"> 기록 </a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4">아이디어</a></li>
 </ul>
 
 <h2> 발표 준비 </h2>
@@ -57,5 +58,4 @@
     <li><a href="">4주차 발표 자료 다운로드</a></li>
     <li><a href="">5주차 발표 자료 다운로드</a></li>
     <li><a href="">6주차 발표 자료 다운로드</a></li>
-    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4">아이디어</a></li>
 </ul>

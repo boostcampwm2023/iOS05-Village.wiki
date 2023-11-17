@@ -15,7 +15,7 @@
 - 멘토 및 멘티 소개
 - 진행하는 프로젝트 및 방향 소개
     - 개인간 대여 서비스 플랫폼 프로젝트를 진행하려 합니다.
-    - [[기획서](https://www.notion.so/8d4804ee6cd547d2bbb192bdf5d8833e?pvs=21)](https://www.notion.so/8d4804ee6cd547d2bbb192bdf5d8833e?pvs=21)
+    - [[기획서](https://github.com/boostcampwm2023/iOS05-Village/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - 질의응답
     - 프로젝트 기획서에 기술 요구사항이 많아서 걱정입니다. 6주차 분량에 적절한지 궁금합니다.
     - 서로 다른 기능을 구현하는 것이 아니라, 기능 내에서 작업을 나누어 같이 구현을 해야합니다. 

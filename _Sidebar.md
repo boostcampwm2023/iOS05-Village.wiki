@@ -36,7 +36,7 @@
 <h2> 멘토링 및 피드백 </h2>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/Week1-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">Week1 멘토링 일지</a></li>
-    <li><a href="">Week2 멘토링 일지</a></li>
+    <li><a href="https://www.notion.so/boostcamp-wm/week2-805a405a3c914e4087f9edbd5ac85693?pvs=4">Week2 멘토링 일지</a></li>
     <li><a href="">Week3 멘토링 일지</a></li>
     <li><a href="">Week4 멘토링 일지</a></li>
     <li><a href="">Week5 멘토링 일지</a></li>
@@ -53,7 +53,7 @@
 <h2> 발표 준비 </h2>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13331972/iOS05-Village-Week1.pdf">1주차 발표 자료 다운로드</a></li>
-    <li><a href="">2주차 발표 자료 다운로드</a></li>
+    <li><a href="https://docs.google.com/presentation/d/1W4w9GZTUkzP3YqtcIPaDXUH_Obe_sEqC_oGjHNLNki0/edit?usp=sharing">2주차 발표 자료 다운로드</a></li>
     <li><a href="">3주차 발표 자료 다운로드</a></li>
     <li><a href="">4주차 발표 자료 다운로드</a></li>
     <li><a href="">5주차 발표 자료 다운로드</a></li>

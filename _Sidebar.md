@@ -44,7 +44,7 @@
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%BA%A0%ED%8D%BC-%ED%94%BC%EB%93%9C%EB%B0%B1">마스터클래스 캠퍼 피드백</a></li>
 </ul>
 
-<h2> 회의 </h2>
+<h2> 회의 (스프린트, 데일리스크럼, 회고) </h2>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%08%ED%9A%8C%EC%9D%98-%EA%B8%B0%EB%A1%9D"> 기록 </a></li>
     <li><a href="https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4">아이디어</a></li>

@@ -46,10 +46,10 @@
 
 <h2> 발표 준비 </h2>
 <ul>
-    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13331972/iOS05-Village-Week1.pdf">1주차 발표 자료 다운로드</a></li>
-    <li><a href="https://docs.google.com/presentation/d/1W4w9GZTUkzP3YqtcIPaDXUH_Obe_sEqC_oGjHNLNki0/edit?usp=sharing">2주차 발표 자료 다운로드</a></li>
-    <li><a href="">3주차 발표 자료 다운로드</a></li>
-    <li><a href="">4주차 발표 자료 다운로드</a></li>
-    <li><a href="">5주차 발표 자료 다운로드</a></li>
-    <li><a href="">6주차 발표 자료 다운로드</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13682926/iOS05-Village-Week1.pdf">1주차 발표 자료 다운로드</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13682932/iOS05-Village-Week2.pdf">2주차 발표 자료 다운로드</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13682931/iOS05-Village-Week3.pdf">3주차 발표 자료 다운로드</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13682930/iOS05-Village-Week4.pdf">4주차 발표 자료 다운로드</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13682929/iOS05-Village-Week5.pdf">5주차 발표 자료 다운로드</a></li>
+    <li><a href="https://github.com/boostcampwm2023/iOS05-Village/files/13682927/iOS05-Village-.pdf">6주차 발표 자료 다운로드</a></li>
 </ul>

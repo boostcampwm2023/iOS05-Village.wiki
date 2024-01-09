@@ -156,7 +156,7 @@
 
 ### BE
 - [채팅 읽음 처리](https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EC%9D%8C%EC%B2%98%EB%A6%AC)
-- [채팅방 목록 응답 DB 쿼리 개선 (진행중)](https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API-DB-%EC%BF%BC%EB%A6%AC-%EC%88%98%EC%A0%95%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%91%EB%8B%B5-%EC%8B%9C%EA%B0%84-%EA%B0%9C%EC%84%A0)
+- [채팅방 목록 응답 API 응답속도 개선](https://github.com/boostcampwm2023/iOS05-Village/wiki/%EC%B1%84%ED%8C%85%EB%B0%A9-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API-DB-%EC%BF%BC%EB%A6%AC-%EC%88%98%EC%A0%95%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%91%EB%8B%B5-%EC%8B%9C%EA%B0%84-%EA%B0%9C%EC%84%A0)
 - [0.0.0.0 에 대한 인스턴스 접속 허용](https://github.com/boostcampwm2023/iOS05-Village/wiki/0.0.0.0-%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%A0%91%EC%86%8D-%ED%97%88%EC%9A%A9)
 - 부하테스트
 - 레디스를 이용한 캐싱

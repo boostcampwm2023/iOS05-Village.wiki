@@ -1,7 +1,7 @@
 ## 트러블 슈팅
 Simulator에서 UITextField를 탭하는 경우 간헐적으로 몇초간 멈추는 현상이 발생했다.
 
-멘토님께서 알려주신 방법중 Xcode Instruments 중에 Time Profiler를 이용하면 응답이 느린 구간을 찾을 수 있었다. 이런 응답이 지연되는 시간중 특히 긴 시간을 `Severe Hang`이라고 한다.
+Xcode Instruments 중에 Time Profiler를 이용하면 응답이 느린 구간을 찾을 수 있다. 응답이 지연되는 시간중 특히 긴 시간을 `Severe Hang`이라고 한다.
 
 ![image](https://github.com/boostcampwm2023/iOS05-Village/assets/128480641/1a77272a-70df-46b5-8991-26f482a0a6da)
 
